@@ -1,0 +1,171 @@
+.lb-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.lb-section {
+  padding: 16px;
+  border-bottom: 0.5px solid #1e1e24;
+}
+
+.activity-section {
+  flex: 1;
+  border-bottom: none;
+}
+
+.panel-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #444;
+  font-family: 'Space Mono', monospace;
+  margin-bottom: 12px;
+}
+
+.lb-empty {
+  font-size: 12px;
+  color: #444;
+}
+
+.lb-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lb-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  transition: background 0.1s;
+}
+
+.lb-row.me {
+  background: rgba(255, 255, 255, 0.04);
+  border: 0.5px solid #333;
+}
+
+.lb-rank {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: #444;
+  width: 20px;
+  flex-shrink: 0;
+}
+
+.lb-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.lb-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.lb-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: #ccc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lb-row.me .lb-name {
+  color: #f0ede8;
+}
+
+.lb-bar-track {
+  height: 2px;
+  background: #222;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.lb-bar-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+.lb-tiles {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  color: #555;
+  flex-shrink: 0;
+}
+
+/* My stats */
+.my-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #555;
+}
+
+.stat-row strong {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: #aaa;
+}
+
+.mini-bar-track {
+  height: 3px;
+  background: #1e1e24;
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: -2px;
+}
+
+.mini-bar-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+/* Activity feed */
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.activity-item {
+  font-size: 11px;
+  color: #666;
+  line-height: 1.45;
+  border-left: 2px solid;
+  padding-left: 8px;
+  animation: feed-in 0.25s ease;
+}
+
+.activity-item.stolen {
+  color: #e24b4a;
+}
+
+@keyframes feed-in {
+  from { opacity: 0; transform: translateX(-4px); }
+  to { opacity: 1; transform: translateX(0); }
+}
