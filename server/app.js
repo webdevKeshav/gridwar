@@ -10,7 +10,6 @@ const connectDB = require('./config/db');
 
 const app = express();
 
-connectDB();
 
 app.use(cors({
   origin: process.env.CLIENT_URL || 'http://localhost:3000',
