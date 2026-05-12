@@ -1,6 +1,6 @@
 import { io } from 'socket.io-client';
 
-const SOCKET_URL = "https://gridwar-phi.vercel.app/";
+const SOCKET_URL = 'https://gridwar-n8ul.onrender.com';
 
 let socket = null;
 

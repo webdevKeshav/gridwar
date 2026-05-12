@@ -1,4 +1,4 @@
-const BASE = 'https://gridwar-phi.vercel.app/api';
+const BASE = 'https://gridwar-n8ul.onrender.com/api';
 
 const request = async (path, options = {}) => {
   const res = await fetch(`${BASE}${path}`, {
