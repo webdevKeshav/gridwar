@@ -5,8 +5,12 @@ const gridRoutes = require('./routes/gridRoutes');
 const playerRoutes = require('./routes/playerRoutes');
 const statsRoutes = require('./routes/statsRoutes');
 const errorHandler = require('./middleware/errorHandler');
+const connectDB = require('./config/db');
+
 
 const app = express();
+
+connectDB();
 
 app.use(cors({
   origin: process.env.CLIENT_URL || 'http://localhost:3000',

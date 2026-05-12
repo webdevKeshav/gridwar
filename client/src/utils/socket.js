@@ -1,6 +1,6 @@
 import { io } from 'socket.io-client';
 
-const SOCKET_URL = process.env.REACT_APP_SERVER_URL || 'http://localhost:5000';
+const SOCKET_URL = "https://gridwar-phi.vercel.app/";
 
 let socket = null;
 
